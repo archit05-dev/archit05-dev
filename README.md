@@ -1,16 +1,76 @@
-## Hi there 👋
 
-<!--
-**archit05-dev/archit05-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# Hey, I'm Archit Singhal 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Java Backend Developer | Spring Boot | Problem Solving**
+
+Computer Science student passionate about backend development, building REST APIs, and solving real-world engineering problems.
+
+### 🚀 About Me
+
+- 🎓 Computer Science student at AKGEC.
+- 💻 Focused on Java and Backend Development.
+- 🔐 Interested in authentication, security, and scalable backend systems.
+- 🧩 Regularly practice Data Structures & Algorithms.
+- 🌱 Exploring system design, Docker, and backend engineering.
+
+### 🛠️ Tech Stack
+
+**Languages**
+
+`Java` · `C` · `SQL`
+
+**Backend Development**
+
+`Spring Boot` · `Spring Security` · `Hibernate` · `JPA` · `JWT` · `REST APIs`
+
+**Databases & Tools**
+
+`PostgreSQL` · `MySQL` · `Docker` · `Git` · `GitHub` · `Maven`
+
+### 💻 Featured Projects
+
+**1. AuthFlow — Authentication & Authorization System**
+
+Spring Boot authentication system featuring JWT authentication, refresh tokens, OTP-based email verification, and secure password hashing.
+
+`Java` `Spring Boot` `Spring Security` `JWT` `PostgreSQL` `Brevo`
+
+[Repository](https://github.com/archit05-dev/auth-flow) · [Live Demo](https://authflow-usby.onrender.com)
+
+**2. Fimmit — Intelligent GitHub Task Recommendation**
+
+Collaborative project recommending GitHub issues based on developers' interests, technical stack, and experience using an ML-powered recommendation pipeline.
+
+`Java` `Spring Boot` `Spring Security` `OAuth2` `PostgreSQL` `GitHub API`
+
+[Backend Repository](https://github.com/archit05-dev/Team-Task-Backend) · [Live Application](https://team-task-frontend-henna.vercel.app)
+
+**3. ExpenseFlow — Expense Management System**
+
+Role-based expense management backend featuring Employee, Manager, and Finance workflows, approval processes, dynamic filtering, and pagination.
+
+`Java` `Spring Boot` `Spring Security` `JWT` `MySQL` `JPA`
+
+[Repository](https://github.com/archit05-dev/expense-flow)
+
+### 🧠 Competitive Programming
+
+- **Codeforces:** [Profile](https://codeforces.com/profile/archit.05) · Maximum Rating: **1363**
+- **CodeChef:** [Profile](https://www.codechef.com/users/archit05) · Maximum Rating: **1499**
+
+### 📊 GitHub Statistics
+
+- [GitHub Profile](https://github.com/archit05-dev)
+- [GitHub Contribution Activity](https://github.com/archit05-dev?tab=overview)
+- [Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=archit05-dev&layout=compact&theme=github_dark)
+
+### 🤝 Let's Connect
+
+- [LinkedIn](https://www.linkedin.com/in/archit-singhal-4a5049389/)
+- [GitHub](https://github.com/archit05-dev)
+
+---
+
+*Keep learning. Keep building. Keep improving.*
+
