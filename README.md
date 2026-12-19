@@ -4,7 +4,7 @@
 
 **Java Backend Developer | Spring Boot | Problem Solving**
 
-Computer Science student passionate about backend development, building REST APIs, and solving real-world engineering problems.
+I build backend applications with Java and Spring Boot, focusing on secure APIs, authentication, and practice problem-solving.
 
 ### 🚀 About Me
 
