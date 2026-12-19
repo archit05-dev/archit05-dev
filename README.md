@@ -59,13 +59,6 @@ Role-based expense management backend featuring Employee, Manager, and Finance w
 - **Codeforces:** [Profile](https://codeforces.com/profile/archit.05) · Maximum Rating: **1363**
 - **CodeChef:** [Profile](https://www.codechef.com/users/archit05) · Maximum Rating: **1499**
 
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=archit05-dev&show_icons=true&theme=github_dark&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=archit05-dev&layout=compact&theme=github_dark&hide_border=true" height="165" />
-</p>
-
 ### 🤝 Let's Connect
 
 <p align="center">
