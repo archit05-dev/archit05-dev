@@ -18,15 +18,15 @@ Computer Science student passionate about backend development, building REST API
 
 **Languages**
 
-`Java` · `C` · `SQL`
+`Java` `C` `C++` `SQL`
 
 **Backend Development**
 
-`Spring Boot` · `Spring Security` · `Hibernate` · `JPA` · `JWT` · `REST APIs`
+`Spring Boot` `Spring Security` `Hibernate` `JPA` `JWT` `REST APIs`
 
 **Databases & Tools**
 
-`PostgreSQL` · `MySQL` · `Docker` · `Git` · `GitHub` · `Maven`
+`PostgreSQL` `MySQL` `Docker` `Git` `GitHub` `Maven`
 
 ### 💻 Featured Projects
 
@@ -61,16 +61,23 @@ Role-based expense management backend featuring Employee, Manager, and Finance w
 
 ### 📊 GitHub Statistics
 
-- [GitHub Profile](https://github.com/archit05-dev)
-- [GitHub Contribution Activity](https://github.com/archit05-dev?tab=overview)
-- [Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=archit05-dev&layout=compact&theme=github_dark)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=archit05-dev&show_icons=true&theme=github_dark&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=archit05-dev&layout=compact&theme=github_dark&hide_border=true" height="165" />
+</p>
 
 ### 🤝 Let's Connect
 
-- [LinkedIn](https://www.linkedin.com/in/archit-singhal-4a5049389/)
-- [GitHub](https://github.com/archit05-dev)
+<p align="center">
+  <a href="https://www.linkedin.com/in/archit-singhal-4a5049389/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/archit05-dev">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-*Keep learning. Keep building. Keep improving.*
+<p align="center"><i>Keep learning. Keep building. Keep improving.</i></p>
 
